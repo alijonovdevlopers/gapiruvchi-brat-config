@@ -1,0 +1,47 @@
+{
+  "update": {
+    "latestVersionCode": 4,
+    "latestVersionName": "4.0",
+    "changelog": "Internetli rejim, jonli avto-kesh, operator aniqlash va onlayn iboralar qo'shildi.",
+    "downloadUrl": "https://t.me/alijonov_aex"
+  },
+  "promo": {
+    "enabled": true,
+    "id": "promo_v4_welcome",
+    "badge": "E'LON",
+    "title": "Gapiruvchi brat kanali",
+    "message": "Yangi ovoz paketlari va yangilanishlar shu yerda e'lon qilinadi.",
+    "buttonText": "Ochish",
+    "url": "https://t.me/alijonov_aex"
+  },
+  "packs": [
+    {
+      "id": "brat",
+      "title": "Jiddiy brat",
+      "subtitle": "Do'stona va erkakcha uslub",
+      "template": "Brat, {ism} qo'ng'iroq qilyapti",
+      "voice": "uz-UZ-SardorNeural"
+    },
+    {
+      "id": "mayin",
+      "title": "Mayin kotiba",
+      "subtitle": "Yumshoq va muloyim ayol ovozi",
+      "template": "Assalomu alaykum, {ism} sizga qo'ng'iroq qilyapti",
+      "voice": "uz-UZ-MadinaNeural"
+    },
+    {
+      "id": "oila",
+      "title": "Oila rejimi",
+      "subtitle": "Qisqa va hurmatli e'lon",
+      "template": "{ism} telefon qilyapti",
+      "voice": "uz-UZ-MadinaNeural"
+    },
+    {
+      "id": "hazil",
+      "title": "Hazilkash o'rtoq",
+      "subtitle": "Do'stlar davrasida maqtanish uchun",
+      "template": "O'rtoq, telefonni ko'tar — {ism} yo'qlayapti!",
+      "voice": "uz-UZ-SardorNeural"
+    }
+  ]
+}
