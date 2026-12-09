@@ -1,13 +1,13 @@
 {
   "update": {
-    "latestVersionCode": 4,
-    "latestVersionName": "4.0",
-    "changelog": "Internetli rejim, jonli avto-kesh, operator aniqlash va onlayn iboralar qo'shildi.",
+    "latestVersionCode": 5,
+    "latestVersionName": "5.0",
+    "changelog": "Infinix/Samsung ovoz muammosi tuzatildi, Firebase statistika va push xabarnoma qo'shildi.",
     "downloadUrl": "https://t.me/alijonov_aex"
   },
   "promo": {
     "enabled": true,
-    "id": "promo_v4_welcome",
+    "id": "promo_v5_welcome",
     "badge": "E'LON",
     "title": "Gapiruvchi brat kanali",
     "message": "Yangi ovoz paketlari va yangilanishlar shu yerda e'lon qilinadi.",
