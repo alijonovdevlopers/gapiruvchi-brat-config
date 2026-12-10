@@ -1,18 +1,18 @@
 {
   "update": {
-    "latestVersionCode": 8,
-    "latestVersionName": "6.2",
-    "changelog": "Maxfiy laboratoriya (5 ta qo'l bilan boshqariladigan AR animatsiya), Tayyor ovozlar onlayn kutubxonasi va barqarorlik yaxshilanishlari.",
+    "latestVersionCode": 9,
+    "latestVersionName": "6.3",
+    "changelog": "v6.3: Maxfiy laboratoriyada + tugma (ZIP va barcha kod tillari), eski Power Orb animatsiyasi, Edge TTS kesh tuzatildi, ovoz yuklashda MB va % ko'rsatkichi.",
     "downloadUrl": "https://t.me/alijonov_aex"
   },
   "promo": {
-    "enabled": true,
-    "id": "v62_voice_order",
-    "badge": "YANGI · v6.2",
-    "title": "O'zingizga xos ism ovozini buyurtma qiling!",
-    "message": "Telegram kanalimizda ismingizni yozib qoldiring — biz ovoz tayyorlab kutubxonaga yuklaymiz, siz 1 bosishda yuklab olasiz.",
-    "buttonText": "Telegram kanalga o'tish (@alijonov_aex)",
-    "url": "https://t.me/alijonov_aex"
+    "enabled": false,
+    "id": "v6_3_promo",
+    "badge": "",
+    "title": "",
+    "message": "",
+    "buttonText": "",
+    "url": ""
   },
   "packs": [
     {
@@ -46,28 +46,37 @@
   ],
   "readyVoices": [
     {
-      "id": "onam_vip",
-      "name": "Onam qo'ng'iroq qilyapti",
+      "id": "ona_hurmat",
+      "name": "Onajon (Hurmatli)",
       "category": "Oila",
-      "subtitle": "Mehribon va samimiy ohangda",
-      "audioUrl": "https://raw.githubusercontent.com/alijonovdevlopers/gapiruvchi-brat-config/main/voices/onam.mp3",
-      "isVip": false
+      "subtitle": "Assalomu alaykum, onajoningiz qo'ng'iroq qilyapti",
+      "audioUrl": "https://raw.githubusercontent.com/alijonovdevlopers/gapiruvchi-brat-config/main/voices/ona.mp3",
+      "ttsText": "Assalomu alaykum, onajoningiz qo'ng'iroq qilyapti, tezroq ko'taring!",
+      "voiceId": "uz-UZ-MadinaNeural",
+      "sizeKb": 48,
+      "durationSec": 4
     },
     {
-      "id": "otam_vip",
-      "name": "Otam qo'ng'iroq qilyapti",
+      "id": "ota_hurmat",
+      "name": "Otajon (Hurmatli)",
       "category": "Oila",
-      "subtitle": "Hurmatli va jiddiy e'lon",
-      "audioUrl": "https://raw.githubusercontent.com/alijonovdevlopers/gapiruvchi-brat-config/main/voices/otam.mp3",
-      "isVip": false
+      "subtitle": "Otangiz telefon qilyapti, darhol javob bering",
+      "audioUrl": "https://raw.githubusercontent.com/alijonovdevlopers/gapiruvchi-brat-config/main/voices/ota.mp3",
+      "ttsText": "Hurmatli brat, otajoningiz qo'ng'iroq qilyapti, darhol javob bering!",
+      "voiceId": "uz-UZ-SardorNeural",
+      "sizeKb": 52,
+      "durationSec": 4
     },
     {
-      "id": "boss_call",
-      "name": "Boss yo'qlayapti",
+      "id": "dostim_hazil",
+      "name": "Yaqin do'stim (Hazil)",
       "category": "Hazil",
-      "subtitle": "Tez ko'taring, muhim qo'ng'iroq!",
-      "audioUrl": "https://raw.githubusercontent.com/alijonovdevlopers/gapiruvchi-brat-config/main/voices/boss.mp3",
-      "isVip": false
+      "subtitle": "Brat, eng yaqin do'sting yo'qlayapti!",
+      "audioUrl": "https://raw.githubusercontent.com/alijonovdevlopers/gapiruvchi-brat-config/main/voices/dostim.mp3",
+      "ttsText": "Brat, eng yaqin do'sting yo'qlayapti, telefonni ko'tar!",
+      "voiceId": "uz-UZ-SardorNeural",
+      "sizeKb": 44,
+      "durationSec": 3
     }
   ]
 }
