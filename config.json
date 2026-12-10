@@ -46,6 +46,33 @@
   ],
   "readyVoices": [
     {
+      "id": "jamshid",
+      "name": "Jamshid",
+      "category": "Ismlar",
+      "subtitle": "Dilzoda (ElevenLabs) • Maxsus ism ovozi",
+      "audioUrl": "https://raw.githubusercontent.com/alijonovdevlopers/gapiruvchi-brat-config/main/voices/ElevenLabs_2026-12-10T19_15_23_Dilzoda%20-%20Silk%20%26%20Friendly_pvc_s50_sim75_v4.mp3",
+      "sizeKb": 34,
+      "durationSec": 3
+    },
+    {
+      "id": "sohibjon",
+      "name": "Sohibjon",
+      "category": "Ismlar",
+      "subtitle": "Dilzoda (ElevenLabs) • Maxsus ism ovozi",
+      "audioUrl": "https://raw.githubusercontent.com/alijonovdevlopers/gapiruvchi-brat-config/main/voices/ElevenLabs_2026-12-10T19_15_49_Dilzoda%20-%20Silk%20%26%20Friendly_pvc_s50_sim75_v4.mp3",
+      "sizeKb": 34,
+      "durationSec": 3
+    },
+    {
+      "id": "hojiakbar_y",
+      "name": "Hojiakbar Y",
+      "category": "Ismlar",
+      "subtitle": "Dilzoda (ElevenLabs) • Maxsus ism ovozi",
+      "audioUrl": "https://raw.githubusercontent.com/alijonovdevlopers/gapiruvchi-brat-config/main/voices/ElevenLabs_2026-12-10T19_21_45_Dilzoda%20-%20Silk%20%26%20Friendly_pvc_s50_sim75_v4.mp3",
+      "sizeKb": 45,
+      "durationSec": 4
+    },
+    {
       "id": "ona_hurmat",
       "name": "Onajon (Hurmatli)",
       "category": "Oila",
