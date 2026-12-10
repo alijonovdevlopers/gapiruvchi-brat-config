@@ -1,16 +1,16 @@
 {
   "update": {
-    "latestVersionCode": 6,
-    "latestVersionName": "6.0",
-    "changelog": "Madina/Sardor ovoz almashishi tuzatildi, <1s tezkor e'lon, Mayin Studio EQ, mikrofon bilan ovoz yozish va Play Store moslashuvi qo'shildi.",
+    "latestVersionCode": 7,
+    "latestVersionName": "6.1",
+    "changelog": "Yangi Liquid Glass ikonka, yon tomondan ochiladigan Sozlamalar, Sokin rejim (23:00-07:00), 3 qadamli Onboarding va aniq TG/WA filtri qo'shildi.",
     "downloadUrl": "https://t.me/alijonov_aex"
   },
   "promo": {
     "enabled": true,
-    "id": "promo_v6_welcome",
+    "id": "promo_v61_welcome",
     "badge": "E'LON",
     "title": "Gapiruvchi brat kanali",
-    "message": "Yangi ovoz paketlari va yangilanishlar shu yerda e'lon qilinadi.",
+    "message": "Yangi v6.1 — yangi ikonka, yon sozlamalar va sokin rejim tayyor!",
     "buttonText": "Ochish",
     "url": "https://t.me/alijonov_aex"
   },
