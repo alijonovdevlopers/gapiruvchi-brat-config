@@ -1,17 +1,17 @@
 {
   "update": {
-    "latestVersionCode": 7,
-    "latestVersionName": "6.1",
-    "changelog": "Yangi Liquid Glass ikonka, yon tomondan ochiladigan Sozlamalar, Sokin rejim (23:00-07:00), 3 qadamli Onboarding va aniq TG/WA filtri qo'shildi.",
+    "latestVersionCode": 8,
+    "latestVersionName": "6.2",
+    "changelog": "Maxfiy laboratoriya (5 ta qo'l bilan boshqariladigan AR animatsiya), Tayyor ovozlar onlayn kutubxonasi va barqarorlik yaxshilanishlari.",
     "downloadUrl": "https://t.me/alijonov_aex"
   },
   "promo": {
     "enabled": true,
-    "id": "promo_v61_welcome",
-    "badge": "E'LON",
-    "title": "Gapiruvchi brat kanali",
-    "message": "Yangi v6.1 — yangi ikonka, yon sozlamalar va sokin rejim tayyor!",
-    "buttonText": "Ochish",
+    "id": "v62_voice_order",
+    "badge": "YANGI · v6.2",
+    "title": "O'zingizga xos ism ovozini buyurtma qiling!",
+    "message": "Telegram kanalimizda ismingizni yozib qoldiring — biz ovoz tayyorlab kutubxonaga yuklaymiz, siz 1 bosishda yuklab olasiz.",
+    "buttonText": "Telegram kanalga o'tish (@alijonov_aex)",
     "url": "https://t.me/alijonov_aex"
   },
   "packs": [
@@ -42,6 +42,32 @@
       "subtitle": "Do'stlar davrasida maqtanish uchun",
       "template": "O'rtoq, telefonni ko'tar — {ism} yo'qlayapti!",
       "voice": "uz-UZ-SardorNeural"
+    }
+  ],
+  "readyVoices": [
+    {
+      "id": "onam_vip",
+      "name": "Onam qo'ng'iroq qilyapti",
+      "category": "Oila",
+      "subtitle": "Mehribon va samimiy ohangda",
+      "audioUrl": "https://raw.githubusercontent.com/alijonovdevlopers/gapiruvchi-brat-config/main/voices/onam.mp3",
+      "isVip": false
+    },
+    {
+      "id": "otam_vip",
+      "name": "Otam qo'ng'iroq qilyapti",
+      "category": "Oila",
+      "subtitle": "Hurmatli va jiddiy e'lon",
+      "audioUrl": "https://raw.githubusercontent.com/alijonovdevlopers/gapiruvchi-brat-config/main/voices/otam.mp3",
+      "isVip": false
+    },
+    {
+      "id": "boss_call",
+      "name": "Boss yo'qlayapti",
+      "category": "Hazil",
+      "subtitle": "Tez ko'taring, muhim qo'ng'iroq!",
+      "audioUrl": "https://raw.githubusercontent.com/alijonovdevlopers/gapiruvchi-brat-config/main/voices/boss.mp3",
+      "isVip": false
     }
   ]
 }
