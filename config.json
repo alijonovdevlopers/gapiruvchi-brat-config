@@ -46,6 +46,105 @@
   ],
   "readyVoices": [
     {
+      "id": "ahliddin_aka",
+      "name": "Ahliddin Aka",
+      "category": "Ismlar",
+      "subtitle": "Dilzoda (ElevenLabs) • Maxsus ism ovozi",
+      "audioUrl": "https://raw.githubusercontent.com/alijonovdevlopers/gapiruvchi-brat-config/main/voices/ElevenLabs_2026-12-10T19_24_12_Dilzoda%20-%20Silk%20%26%20Friendly_pvc_s50_sim75_v4.mp3",
+      "sizeKb": 39,
+      "durationSec": 3
+    },
+    {
+      "id": "abdulhafiz",
+      "name": "Abdulhafiz",
+      "category": "Ismlar",
+      "subtitle": "ElevenLabs AI • Maxsus ism ovozi",
+      "audioUrl": "https://raw.githubusercontent.com/alijonovdevlopers/gapiruvchi-brat-config/main/voices/Abdulhafiz.mp3",
+      "sizeKb": 38,
+      "durationSec": 3
+    },
+    {
+      "id": "abdulloh",
+      "name": "Abdulloh",
+      "category": "Ismlar",
+      "subtitle": "ElevenLabs AI • Maxsus ism ovozi",
+      "audioUrl": "https://raw.githubusercontent.com/alijonovdevlopers/gapiruvchi-brat-config/main/voices/Abdulloh.mp3",
+      "sizeKb": 29,
+      "durationSec": 3
+    },
+    {
+      "id": "amaki",
+      "name": "Amaki",
+      "category": "Oila",
+      "subtitle": "ElevenLabs AI • Oila ovozi",
+      "audioUrl": "https://raw.githubusercontent.com/alijonovdevlopers/gapiruvchi-brat-config/main/voices/Amaki.mp3",
+      "sizeKb": 29,
+      "durationSec": 3
+    },
+    {
+      "id": "begzodbek",
+      "name": "Begzodbek",
+      "category": "Ismlar",
+      "subtitle": "ElevenLabs AI • Maxsus ism ovozi",
+      "audioUrl": "https://raw.githubusercontent.com/alijonovdevlopers/gapiruvchi-brat-config/main/voices/Begzodbek.mp3",
+      "sizeKb": 37,
+      "durationSec": 3
+    },
+    {
+      "id": "habibullo",
+      "name": "Habibullo",
+      "category": "Ismlar",
+      "subtitle": "ElevenLabs AI • Maxsus ism ovozi",
+      "audioUrl": "https://raw.githubusercontent.com/alijonovdevlopers/gapiruvchi-brat-config/main/voices/Habibullo.mp3",
+      "sizeKb": 29,
+      "durationSec": 3
+    },
+    {
+      "id": "hamidullo",
+      "name": "Hamidullo",
+      "category": "Ismlar",
+      "subtitle": "ElevenLabs AI • Maxsus ism ovozi",
+      "audioUrl": "https://raw.githubusercontent.com/alijonovdevlopers/gapiruvchi-brat-config/main/voices/Hamidullo.mp3",
+      "sizeKb": 34,
+      "durationSec": 3
+    },
+    {
+      "id": "oyatillo",
+      "name": "Oyatillo",
+      "category": "Ismlar",
+      "subtitle": "ElevenLabs AI • Maxsus ism ovozi",
+      "audioUrl": "https://raw.githubusercontent.com/alijonovdevlopers/gapiruvchi-brat-config/main/voices/Oyatillo.mp3",
+      "sizeKb": 29,
+      "durationSec": 3
+    },
+    {
+      "id": "sardor_aka",
+      "name": "Sardor Aka",
+      "category": "Ismlar",
+      "subtitle": "ElevenLabs AI • Maxsus ism ovozi",
+      "audioUrl": "https://raw.githubusercontent.com/alijonovdevlopers/gapiruvchi-brat-config/main/voices/Sardor_Aka.mp3",
+      "sizeKb": 31,
+      "durationSec": 3
+    },
+    {
+      "id": "sardor",
+      "name": "Sardor",
+      "category": "Ismlar",
+      "subtitle": "ElevenLabs AI • Maxsus ism ovozi",
+      "audioUrl": "https://raw.githubusercontent.com/alijonovdevlopers/gapiruvchi-brat-config/main/voices/Sardor.mp3",
+      "sizeKb": 31,
+      "durationSec": 3
+    },
+    {
+      "id": "shukurullo",
+      "name": "Shukurullo",
+      "category": "Ismlar",
+      "subtitle": "ElevenLabs AI • Maxsus ism ovozi",
+      "audioUrl": "https://raw.githubusercontent.com/alijonovdevlopers/gapiruvchi-brat-config/main/voices/Shukurullo.mp3",
+      "sizeKb": 32,
+      "durationSec": 3
+    },
+    {
       "id": "jamshid",
       "name": "Jamshid",
       "category": "Ismlar",
