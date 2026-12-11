@@ -1,13 +1,13 @@
 {
   "update": {
-    "latestVersionCode": 10,
-    "latestVersionName": "6.4",
-    "changelog": "v6.4: Apple iOS 26 Liquid Glass tugmalar va kartalar, 4 bo'limli Liquid Tab Bar (surish + bosish), jonli to'luvchi Morph Progress tugmalari, dumaloq to'lqinli Tungi/Kunduzgi rejim va 'aka -> Aka' talaffuz tuzatishi.",
+    "latestVersionCode": 11,
+    "latestVersionName": "6.5",
+    "changelog": "v6.5: Haqiqiy 3D optik sinishli (Refractive AGSL GPU) Liquid Glass kartalar va tugmalar, jonli harakatlanuvchi neon nur foni va Tayyor ovozlarda o'ng yondagi ixcham Yuklash/Biriktirish tugmasi.",
     "downloadUrl": "https://t.me/alijonov_aex"
   },
   "promo": {
     "enabled": false,
-    "id": "v6_4_promo",
+    "id": "v6_5_promo",
     "badge": "",
     "title": "",
     "message": "",
