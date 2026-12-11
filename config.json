@@ -1,13 +1,13 @@
 {
   "update": {
-    "latestVersionCode": 9,
-    "latestVersionName": "6.3",
-    "changelog": "v6.3: Maxfiy laboratoriyada + tugma (ZIP va barcha kod tillari), eski Power Orb animatsiyasi, Edge TTS kesh tuzatildi, ovoz yuklashda MB va % ko'rsatkichi.",
+    "latestVersionCode": 10,
+    "latestVersionName": "6.4",
+    "changelog": "v6.4: Apple iOS 26 Liquid Glass tugmalar va kartalar, 4 bo'limli Liquid Tab Bar (surish + bosish), jonli to'luvchi Morph Progress tugmalari, dumaloq to'lqinli Tungi/Kunduzgi rejim va 'aka -> Aka' talaffuz tuzatishi.",
     "downloadUrl": "https://t.me/alijonov_aex"
   },
   "promo": {
     "enabled": false,
-    "id": "v6_3_promo",
+    "id": "v6_4_promo",
     "badge": "",
     "title": "",
     "message": "",
@@ -16,32 +16,32 @@
   },
   "packs": [
     {
-      "id": "brat",
-      "title": "Jiddiy brat",
-      "subtitle": "Do'stona va erkakcha uslub",
+      "id": "brat_classic",
+      "title": "Brat Klassik",
+      "subtitle": "Sardor · «Brat, {ism} qo'ng'iroq qilyapti»",
       "template": "Brat, {ism} qo'ng'iroq qilyapti",
-      "voice": "uz-UZ-SardorNeural"
+      "voiceId": "uz-UZ-SardorNeural"
     },
     {
-      "id": "mayin",
-      "title": "Mayin kotiba",
-      "subtitle": "Yumshoq va muloyim ayol ovozi",
-      "template": "Assalomu alaykum, {ism} sizga qo'ng'iroq qilyapti",
-      "voice": "uz-UZ-MadinaNeural"
+      "id": "madina_soft",
+      "title": "Mayin Madina",
+      "subtitle": "Madina · «Assalomu alaykum, {ism} qo'ng'iroq qilyapti»",
+      "template": "Assalomu alaykum, {ism} qo'ng'iroq qilyapti",
+      "voiceId": "uz-UZ-MadinaNeural"
     },
     {
-      "id": "oila",
-      "title": "Oila rejimi",
-      "subtitle": "Qisqa va hurmatli e'lon",
+      "id": "short_fast",
+      "title": "Qisqa va Tez",
+      "subtitle": "Madina · «{ism} telefon qilyapti»",
       "template": "{ism} telefon qilyapti",
-      "voice": "uz-UZ-MadinaNeural"
+      "voiceId": "uz-UZ-MadinaNeural"
     },
     {
-      "id": "hazil",
-      "title": "Hazilkash o'rtoq",
-      "subtitle": "Do'stlar davrasida maqtanish uchun",
-      "template": "O'rtoq, telefonni ko'tar — {ism} yo'qlayapti!",
-      "voice": "uz-UZ-SardorNeural"
+      "id": "boss_style",
+      "title": "Jiddiy Uslub",
+      "subtitle": "Sardor · «Diqqat, {ism} aloqaga chiqmoqda»",
+      "template": "Diqqat, {ism} aloqaga chiqmoqda",
+      "voiceId": "uz-UZ-SardorNeural"
     }
   ],
   "readyVoices": [
